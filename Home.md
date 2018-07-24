@@ -2,7 +2,7 @@
 SpeedTracker tracks your speed using your phone's accelerometer and determines how lawful of a driver you are based on your speed. It will also tell you how much time you saved or lost by not driving at the speed limit. 
 ​
 ## Audience
-Anyone who drives or uses a ride sharing service can see how fast they are going and see how much time they saved by (probably) going faster than the speed limit. Users can make better decisions about speeding and risking a ticket by looking at the time advantage. (I speed often) 
+Anyone who drives or uses a ride sharing service can see how fast they are going and see how much time they saved by (probably) going faster than the speed limit. Users can make better decisions about speeding and risking a ticket by looking at the time advantage. The app is meant to give users a better sense of the consequences of speeding and hopefully discourage it. 
 ​
 ## Experience
 A user opens the app and is directed to a screen with a singular button that says 'Start'. Pressing this button takes them to another view controller that shows a speedometer for the duration of their trip and has a button at the bottom of the screen that says 'End'. On that screen, there will also be a speed limit sign. The screen will turn red if the user is speeding. After they press end, they can see data relating to how frequently they sped and the time differential if they had followed the speed limit.  
@@ -28,7 +28,11 @@ A user opens the app and is directed to a screen with a singular button that say
 - need to get data from phone's accelerometer 
 - need speed limit at current area (Google Maps Roads API) 
 - need to track location (MapKit or Google Maps API) 
-- possibly store trips using Firebase
+
+## 2.0 Features (if there's time) 
+- create a save/share feature using Firebase 
+- use location to figure out cost of speeding violations and make an estimate of how much a ticket would cost for that trip if the user got caught 
+- Game-ify it so you can compete against your friends to get the best lawfulness rating 
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
